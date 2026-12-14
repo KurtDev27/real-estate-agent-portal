@@ -1,0 +1,27 @@
+{
+  "name": "real-estate-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174 --strictPort",
+    "build": "tsc --noEmit && vite build --base=./",
+    "test": "node test.mjs && node portfolio.test.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4174 --strictPort"
+  },
+  "dependencies": {
+    "react": "^19",
+    "react-dom": "^19",
+    "lucide-react": "^0.545.0",
+    "@fontsource/dm-sans": "^5",
+    "@fontsource/lora": "^5"
+  },
+  "devDependencies": {
+    "vite": "^7",
+    "typescript": "^5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "playwright": "^1.55",
+    "sharp": "^0.34",
+    "prettier": "^3"
+  }
+}
